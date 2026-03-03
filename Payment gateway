@@ -1,0 +1,11 @@
+import java.util.Scanner;
+
+class PaymentGateway {
+    private double balance;
+
+    public PaymentGateway(double balance) {
+        this.balance = balance;
+    }
+
+    // Make payment
+    public void
